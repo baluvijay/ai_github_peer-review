@@ -1,0 +1,32 @@
+{
+  "name": "ai_github_peer-review",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "worker": "node src/worker.js",
+    "dev:worker": "nodemon src/worker.js",
+    "start:combined": "node src/server.js",
+    "dev:combined": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test-setup": "node test-setup.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@octokit/rest": "^19.0.13",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "mongoose": "^7.8.7",
+    "node-cron": "^4.2.1",
+    "ollama": "^0.5.17"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

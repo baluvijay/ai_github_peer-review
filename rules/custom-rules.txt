@@ -1,0 +1,37 @@
+# Custom Code Review Rules
+
+## Code Quality Standards
+- Ensure all functions have meaningful names that describe their purpose
+- Check for proper error handling and exception management
+- Verify that code follows the project's coding style guidelines
+- Look for code duplication and suggest refactoring opportunities
+
+## Security Guidelines
+- Identify potential SQL injection vulnerabilities
+- Check for proper input validation and sanitization
+- Look for hardcoded secrets or sensitive information
+- Verify proper authentication and authorization checks
+- Check for XSS vulnerabilities in web applications
+
+## Performance Considerations
+- Identify inefficient algorithms or data structures
+- Look for unnecessary database queries or API calls
+- Check for memory leaks or resource management issues
+- Suggest optimizations for loops and data processing
+
+## Maintainability
+- Ensure code is well-documented with clear comments
+- Check for proper separation of concerns
+- Look for overly complex functions that could be simplified
+- Verify consistent naming conventions throughout the codebase
+
+## Testing
+- Ensure adequate test coverage for new functionality
+- Check for proper unit test structure and naming
+- Look for integration test scenarios that might be missing
+
+## Best Practices
+- Follow DRY (Don't Repeat Yourself) principle
+- Ensure proper use of design patterns where appropriate
+- Check for proper logging and debugging capabilities
+- Verify that code is readable and self-explanatory

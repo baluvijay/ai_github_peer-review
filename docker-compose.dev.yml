@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # Development overrides for the app service
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src:ro
+      - ./rules:/app/rules:ro
+      - ./package.json:/app/package.json:ro
+    environment:
+      - NODE_ENV=development
+      - POLLING_INTERVAL_SECONDS=5
+    command: ["npm", "run", "dev"]
+    ports:
+      - "9229:9229"  # Node.js debug port
+
+  # Development overrides for MongoDB
+  mongodb:
+    ports:
+      - "27017:27017"
+      - "27018:27018"  # Additional port for development tools
+
+  # Development overrides for Ollama
+  ollama:
+    ports:
+      - "11434:11434"
+      - "11435:11435"  # Additional port for development tools
